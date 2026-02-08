@@ -1,6 +1,7 @@
 # crackboard.dev
 
 [![wakatime](https://wakatime.com/badge/github/wakatime/crackboard.dev.svg)](https://wakatime.com/badge/github/wakatime/crackboard.dev)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fcrackboard.dev.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fcrackboard.dev?ref=badge_shield)
 
 - Prod: https://crackboard.dev
 - Dev: http://localhost:3000
@@ -67,3 +68,7 @@ Set the `TEST_PROD` flag to true in `constants/index.ts` to use the production a
 ## Login on Dev Android Mobile Simulator
 
 The Android simulator treats `localhost` as the simulator itself, so when logging in via GitHub just edit the localhost urls and replace with `10.0.2.2`.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fcrackboard.dev.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fcrackboard.dev?ref=badge_large)
